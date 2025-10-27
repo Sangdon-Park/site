@@ -1,0 +1,5 @@
+{
+  "name": "Game Logo AI Generator",
+  "description": "Generate ten unique game logo concepts based on your game's name, genre, and atmosphere using the Gemini AI. The logos are created on a clean white background for easy editing.",
+  "requestFramePermissions": []
+}
